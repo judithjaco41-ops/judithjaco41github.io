@@ -1,0 +1,49 @@
+body {
+background-color: rgb(121, 47, 96);
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+color: rgb(236, 209, 228);
+}
+
+.temaprincipal{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: #c082a6;
+}
+
+.menu{
+list-style:none;
+	padding:0px;
+	margin:0px;
+}
+
+.tema{
+    color: #c082a6;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.menu li{
+float: left;
+}
+
+.menu li a{
+display:block;
+    width:100px;
+    height:20px;
+    text-decoration:none;
+    text-align:center;
+    color:#d48484;
+}
+
+.menu li a:hover{
+
+background-color:#fff;
+	color:#380b27;
+    }
+
+    .tabla{
+     border-color: rgb(250, 162, 243);
+    }
+
+    .menu li a{
+    text-align: center;
+}
