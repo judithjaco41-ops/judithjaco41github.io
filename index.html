@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daya Juice | Sabores Tropicales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Daya Juice <span>🍹</span></div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#sabores">Sabores</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Refresca tu día con lo natural</h1>
+            <p>Disfruta de los mejores jugos artesanales en San José de Comayagua.</p>
+            <a href="https://wa.me/50487740227" class="btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> Pide por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <section id="sabores" class="sabores-container">
+        <h2>Nuestros Sabores Tropicales</h2>
+        <div class="grid-sabores">
+            
+            <div class="tarjeta-sabor maracuya">
+                <div class="icono-sabor">🟡</div>
+                <h3>Maracuyá</h3>
+                <p>El balance perfecto entre ácido y dulce. Pura pasión tropical en tu paladar.</p>
+            </div>
+
+            <div class="tarjeta-sabor jamaica">
+                <div class="icono-sabor">🔴</div>
+                <h3>Jamaica</h3>
+                <p>Refrescante e intensa. Hecha con flores de la mejor calidad para calmar tu sed.</p>
+            </div>
+
+            <div class="tarjeta-sabor chia-limon">
+                <div class="icono-sabor">🟢</div>
+                <h3>Chía y Limón</h3>
+                <p>La combinación perfecta para llenarte de energía y frescura natural.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-container">
+        <div class="contacto-info">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes un evento o quieres hacer un pedido grande? Escríbenos directamente.</p>
+            
+            <div class="detalles">
+                <p><i class="fas fa-map-marker-alt"></i> San José de Comayagua, Honduras</p>
+                <p><i class="fas fa-phone"></i> +504 8774-0227</p>
+            </div>
+
+            <a href="https://wa.me/50487740227" class="btn-whatsapp-large" target="_blank">
+                <i class="fab fa-whatsapp"></i> Chatea con nosotros
+            </a>
+        </div>
+
+        <div class="contacto-formulario">
+            <form action="https://formsubmit.co/judithjaco41@gmail.com" method="POST">
+                <input type="text" name="nombre" placeholder="Tu Nombre" required>
+                <input type="email" name="correo" placeholder="Tu Correo Electrónico" required>
+                <textarea name="mensaje" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                
+                <input type="hidden" name="_next" value="https://tu-sitio-web.com/gracias.html">
+                <input type="hidden" name="_captcha" value="false">
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Daya Juice. Todos los derechos reservados. San José de Comayagua, Honduras.</p>
+    </footer>
+
+</body>
+</html>
